@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>蒜香烏龍豆乾｜遵循古法・香傳千里</title>
+<style>
+：根 {
+--主色：#9e1b24；
+--primary-dark: #741118;
+--bg: #fdf6f0;
+--card: #ffffff;
+--text: #2c2625;
+--已靜音：#6e625f；
+--重音符號: #f6e4d7;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+身體 {
+font-family: "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+background: var(--bg);
+顏色：var(--text);
+行高：1.65；
+}
+頭部{
+背景：線性漸變（135deg，var（--primary-dark），var（--primary））；
+顏色：#fff；
+文字對齊方式：居中；
+內邊距：36px 16px；
+}
+標題 h1 { 字體大小：2.2rem；字母間距：3px； }
+header p { margin-top: 8px; font-size: 1.05rem; opacity: 0.95; }
+.badge-row {
+margin-top: 14px;
+顯示方式：flex；
+justify-content: center;
+flex-wrap：包裹；
+間隙：8像素；
+}
+。徽章 {
+背景色：rgba(255,255,255,0.16);
+border: 1px solid rgba(255,255,255,0.35);
+內邊距：4px 12px；
+圓角半徑：999px；
+字體大小：0.85rem；
+}
+。容器 {
+最大寬度：960像素；
+margin: 0 auto;
+內邊距：24px 16px 48px；
+}
+.hero-img {
+寬度：100%；
+最大高度：460像素；
+object-fit: 覆蓋;
+圓角半徑：14px；
+box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+顯示：塊；
+margin-bottom: 28px;
+}
+h2 {
+顏色：var(--primary);
+border-left: 5px solid var(--primary);
+左邊距：12px；
+margin: 28px 0 14px;
+字體大小：1.35rem；
+}
+.menu-grid {
+顯示方式：網格；
+grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+間隙：12像素；
+}
+.menu-item {
+background: var(--card);
+內邊距：14px 16px；
+圓角半徑：12px；
+box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+顯示方式：flex；
+justify-content: 空格;
+align-items: center;
+字體粗細：600；
+border: 1px solid #f0e3da;
+}
+.menu-item.selectable { cursor: pointer; transition: 0.15s; }
+.menu-item.selectable.active {
+邊框顏色：var(--primary);
+background: var(--accent);
+}
+.price { color: var(--primary); font-weight: 700; }
+.order-box, .info-box {
+background: var(--card);
+內邊距：20px；
+圓角半徑：14px；
+box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+border: 1px solid #f0e3da;
+}
+.controls {
+顯示方式：flex；
+flex-wrap：包裹；
+間隙：12像素；
+margin-top: 14px;
+align-items: center;
+}
+選擇，按鈕 {
+字體系列：繼承；
+內邊距：10px 14px；
+圓角半徑：10px；
+border: 1px solid #d9c5b8;
+字體大小：0.95rem；
+}
+按鈕 {
+background: var(--primary);
+顏色：#fff；
+邊框：無；
+字體粗細：600；
+遊標：指針；
+}
+按鈕：懸停{ 背景：var(--primary-dark); }
+.order-preview {
+margin-top: 14px;
+內邊距：12px 14px；
+background: var(--bg);
+圓角半徑：10px；
+字體大小：0.95rem；
+空格：行前空格；
+}
+.info-box p { margin-bottom: 10px; color: var(--text); }
+.info-box p:last-child { margin-bottom: 0; }
+.muted { color: var(--muted); font-size: 0.92rem; }
+頁尾 {
+文字對齊方式：居中；
+內邊距：24px 16px；
+顏色：var(--muted);
+字體大小：0.9rem；
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>蒜香烏龍豆乾</h1>
+<p>遵循古法・香傳千里</p>
+<div class="badge-row">
+<span class="badge">中壢新明夜市403B</span>
+<span class="badge">現鹵入味</span>
+<span class="badge">大小綜合可選</span>
+</div>
+</header>
+
+<div class="container">
+<img src="images/shop.jpg" alt="蒜香烏龍豆乾攤位" class="hero-img" />
+
+<h2>人氣選單（點選可加入預點清單）</h2>
+<div class="menu-grid" id="menuGrid">
+<div class="menu-item selectable" data-name="蒜香豆乾" data-price="80"><span>蒜香豆乾</span><span class="price">$80</span></div>
+<div class="menu-item selectable" data-name="蒜香素肚" data-price="85"><span>蒜香素肚</span><span class="price">$85</span></div>
+<div class="menu-item selectable" data-name="蒜香蘭花乾" data-price="80"><span>蒜香蘭花乾</span><span class="price">$80</span></div>
+<div class="menu-item selectable" data-name="蒜香豆皮" data-price="80"><span>蒜香豆皮</span><span class="price">$80</span></div>
+<div class="menu-item selectable" data-name="蒜香百頁" data-price="80"><span>蒜香百頁</span><span class="price">$80</span></div>
+<div class="menu-item selectable" data-name="蒜香米血" data-price="80"><span>蒜香米血</span><span class="price">$80</span></div>
+<div class="menu-item selectable" data-name="大綜合" data-price="150"><span>大綜合</span><span class="price">150美元</span></div>
+<div class="menu-item selectable" data-name="小綜合" data-price="80"><span>小綜合</span><span class="price">$80</span></div>
+</div>
+
+<h2>快速產生點餐文字</h2>
+<div class="order-box">
+<p class="muted">選好品項與辣度後按複製，可直接貼給攤位確認備餐。 </p>
+<div class="controls">
+<label>
+辣度：
+<select id="spicySelect">
+<option value="不辣">不辣</option>
+<option value="微辣">微辣</option>
+<option value="中辣">中辣</option>
+<option value="大辣">大辣</option>
+</select>
+</label>
+<label>
+蒜味：
+<select id="garlicSelect">
+<option value="正常蒜">正常蒜</option>
+<option value="加蒜">加蒜</option>
+<option value="少蒜">少蒜</option>
+</select>
+</label>
+<button type="button" id="copyBtn">複製點餐內容</button>
+</div>
+<div class="order-preview" id="orderPreview">尚未選擇商品項</div>
+</div>
+
+<h2>店資訊</h2>
+<div class="info-box">
+<p><strong>攤位位置：</strong>桃園市中壢區・中壢新明夜市 403B 攤位</p>
+<p><strong>特色風味：</strong>烏龍茶結合香蒜香滷汁，適合宵夜、聚餐與下酒搭配</p>
+<p><strong>取餐方式：</strong>現場點餐取餐（可先用上方清單核對商品項目）</p>
+</div>
+</div>
+
+<頁尾>
+© 2026 蒜香烏龍豆乾（ mywebgao.vercel.app ）
+</footer>
+
+<script>
+const selected = new Map();
+const Preview = document.getElementById('orderPreview');
+const spicySelect = document.getElementById('spicySelect');
+const garlicSelect = document.getElementById('garlicSelect');
+const copyBtn = document.getElementById('copyBtn');
+
+function renderOrder() {
+如果 (selected.size === 0) {
+Preview.textContent = '尚未選擇商品項';
+返回;
+}
+令總數 = 0；
+constlines = ['【蒜香烏龍豆乾點餐】'];
+selected.forEach((price, name) => {
+總價 += 價格；
+lines.push(`- ${name} ($${price})`);
+});
+lines.push(`辣度：${spicySelect.value}｜${garlicSelect.value}`);
+lines.push(`倉庫總數：$${total}`);
+preview.textContent = lines.join('\n');
+}
+
+document.querySelectorAll('.menu-item.selectable').forEach(el => {
+el.addEventListener('click', () => {
+const name = el.dataset.name ;
+const price = Number(el.dataset.price);
+如果 (selected.has(name)) {
+selected.delete(name);
+el.classList.remove('active');
+} 別的 {
+selected.set(name, price);
+el.classList.add('active');
+}
+renderOrder();
+});
+});
+
+spicySelect.addEventListener('change', renderOrder);
+garlicSelect.addEventListener('change', renderOrder);
+
+copyBtn.addEventListener('click', async () => {
+嘗試 {
+await navigator.clipboard.writeText(preview.textContent);
+copyBtn.textContent = '已複製！ ';
+setTimeout(() => { copyBtn.textContent = '複製點餐內容'; }, 1500);
+} 抓住 {
+copyBtn.textContent = '請手動複製下方文字';
+}
+});
+</script>
+</body>
+</html>
